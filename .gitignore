@@ -1,0 +1,13 @@
+node_modules
+dist
+*.log
+.vscode/
+.DS_Store
+custom-nodes/node_modules
+custom-nodes/dist
+postgres_data
+# Environment files
+.env
+.env.*
+.env.local
+.env.production

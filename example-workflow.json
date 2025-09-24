@@ -1,0 +1,47 @@
+{
+    "name": "Test Random Node - Exemplo",
+    "nodes": [
+        {
+            "parameters": {},
+            "id": "5d49e6f8-ed2b-4678-9a81-8c1d5c4e6f12",
+            "name": "Manual Trigger",
+            "type": "n8n-nodes-base.manualTrigger",
+            "typeVersion": 1,
+            "position": [
+                820,
+                300
+            ]
+        },
+        {
+            "parameters": {
+                "operation": "generateRandomNumber",
+                "min": 1,
+                "max": 100
+            },
+            "id": "3a7b8c9d-1e2f-4a5b-8c9d-0e1f2a3b4c5d",
+            "name": "Random Number Generator",
+            "type": "random",
+            "typeVersion": 1,
+            "position": [
+                1040,
+                300
+            ]
+        }
+    ],
+    "connections": {
+        "Manual Trigger": {
+            "main": [
+                [
+                    {
+                        "node": "Random Number Generator",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        }
+    },
+    "active": false,
+    "settings": {},
+    "versionId": "d5d8fbb5-6c5d-43b4-9c5d-8f3e9a1b2c3d"
+}
